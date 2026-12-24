@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:0F2027,50:14505C,100:2C7A7B&text=Reza%20Rizki%20Venino&fontColor=F6C453&fontSize=52&animation=fadeIn" width="100%" alt="Header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=2CB5B0&center=true&vCenter=true&width=600&lines=Aspiring+Network+Engineer;Siswa+SIJA+SMKN+1+Cibinong;Selalu+penasaran+dengan+dunia+jaringan" alt="Peran dan keahlian" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=2CB5B0&center=true&vCenter=true&width=600&lines=Network+Engineer;Siswa+SIJA+SMKN+1+Cibinong;Selalu+penasaran+dengan+dunia+jaringan" alt="Peran dan keahlian" />
 
 <a href="mailto:Rezavenino1802@gmail.com"><img src="assets/gmail.png" height="48" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.instagram.com/rezarizkyvenino/"><img src="assets/instagram.png" height="48" alt="Instagram" /></a>
 
